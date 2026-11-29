@@ -16,8 +16,8 @@ android {
         applicationId 'com.xlythe.saolauncher.smsextension'
         minSdk 23
         targetSdk 37
-        versionCode 13
-        versionName '2.5'
+        versionCode 14
+        versionName '2.5.1'
     }
     buildFeatures { buildConfig = true }
     sourceSets.main {
